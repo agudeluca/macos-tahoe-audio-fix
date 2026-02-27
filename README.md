@@ -14,9 +14,34 @@ This is especially useful for:
 
 ---
 
-## ⚙️ Installation
+## ⚡ One-line install (recommended)
 
-Clone the repo:
+```bash
+curl -fsSL https://raw.githubusercontent.com/agudeluca/macos-tahoe-audio-fix/main/install.sh | bash
+```
+
+The fix will run automatically in the background and persist across reboots.
+
+### Alternative without curl
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/agudeluca/macos-tahoe-audio-fix/main/install.sh)
+```
+
+```bash
+wget -qO- https://raw.githubusercontent.com/agudeluca/macos-tahoe-audio-fix/main/install.sh | bash
+```
+
+> **Security note**: If you prefer, download and inspect the installer before running:
+> ```bash
+> curl -fsSL https://raw.githubusercontent.com/agudeluca/macos-tahoe-audio-fix/main/install.sh -o install.sh
+> cat install.sh  # inspect
+> ./install.sh
+> ```
+
+---
+
+## ⚙️ Manual install (from clone)
 
 ```bash
 git clone https://github.com/agudeluca/macos-tahoe-audio-fix.git
@@ -25,11 +50,15 @@ chmod +x install.sh
 ./install.sh
 ```
 
-The fix will run automatically in the background and persist across reboots.
-
 ---
 
 ## 🧹 Uninstall
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/agudeluca/macos-tahoe-audio-fix/main/uninstall.sh | bash
+```
+
+Or if you have the repo cloned:
 
 ```bash
 chmod +x uninstall.sh
